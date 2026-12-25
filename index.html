@@ -127,7 +127,7 @@
   .about-grid p{color:#4a4740;margin:0 0 18px}
   .pillars{display:flex;gap:14px;margin-top:26px;flex-wrap:wrap}
   .pillars div{flex:1;min-width:120px;background:var(--paper-2);border-radius:14px;padding:18px}
-  .pillars .num{font-family:'Playfair Display',serif;font-size:1.7rem;font-weight:800;color:var(--red)}
+  .pillars .num{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:800;color:var(--red)}
   .pillars .num.g{color:var(--green)}
   .pillars .num.k{color:var(--black)}
   .pillars small{display:block;color:var(--muted);font-size:.82rem;margin-top:4px;line-height:1.4}
@@ -219,19 +219,6 @@
   .footer-brand span{font-family:'Playfair Display',serif;font-size:1rem}
   .disclaimer{background:#141311;color:rgba(251,249,245,.4);text-align:center;font-size:.74rem;padding:16px;letter-spacing:.04em}
 
-  /* apply / form */
-  .apply{background:var(--cream)}
-  .apply-wrap{max-width:680px;margin:0 auto}
-  .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:6px}
-  .field{display:flex;flex-direction:column;gap:7px}
-  .field.full{grid-column:1 / -1}
-  .field label{font-size:.8rem;font-weight:600;letter-spacing:.03em;color:var(--ink)}
-  .field input,.field textarea{font-family:inherit;font-size:1rem;padding:13px 15px;border:1.5px solid rgba(29,29,27,.18);border-radius:12px;background:#fff;color:var(--ink);transition:border .2s,box-shadow .2s}
-  .field input:focus,.field textarea:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px rgba(20,105,63,.15)}
-  .field textarea{resize:vertical;min-height:120px}
-  .form-actions{margin-top:24px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-  .form-note{font-size:.82rem;color:var(--muted)}
-  .honey{position:absolute!important;left:-9999px}
 
   @media (max-width:920px){
     .hero-inner{grid-template-columns:1fr;text-align:center;padding:72px 0 80px}
@@ -251,7 +238,6 @@
     .contact-grid{grid-template-columns:1fr}
     .tl-row{grid-template-columns:1fr;gap:6px}
     section{padding:72px 0}
-    .form-grid{grid-template-columns:1fr}
   }
 </style>
 </head>
@@ -276,7 +262,7 @@
         <a href="index.html" class="active">EN</a>
         <a href="cs.html">CZ</a>
       </span>
-      <a class="btn btn-primary nav-cta" href="#contact">Visit Us</a>
+      <a class="btn btn-primary nav-cta" href="#contact">Contact</a>
     </div>
   </div>
 </header>
@@ -288,13 +274,12 @@
     <div class="hero-text">
       <p class="eyebrow" style="color:#dcb264">Born from a love of cigars</p>
       <h1>We came for the cigars.<br>We stayed for the <em>people</em>.</h1>
-      <p class="lead">Cigar Club Žertovo is a place for good company, friendship, interesting conversation and, of course, good cigars. Pull up a chair — the evening is just getting started.</p>
+      <p class="lead">Cigar Club Žertovo is a private club for good company, friendship, interesting conversation and, of course, good cigars. By invitation only.</p>
       <div class="loc">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-5.5 7-11a7 7 0 0 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
         Bristvi Křečhoř 18
       </div>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="#join">Become a Member</a>
         <a class="btn btn-ghost" href="#events">See What We Do</a>
       </div>
     </div>
@@ -318,7 +303,7 @@
       <p class="eyebrow">The Club</p>
       <h2>A club made by its people.</h2>
       <p>Žertovo was born from a love of cigars. Over time, it turned out that the cigars weren’t the most important part. What matters most is the people who keep coming back, spend time together and create the atmosphere that gives the club its character.</p>
-      <p>We don’t want to be overly formal or closed off. At Bristvi Křečhoř 18 you can light up in peace, open a good bottle and talk for as long as you like.</p>
+      <p>We only invite people we want to spend time with. At Bristvi Křečhoř 18, in private, we light up, open a good bottle and talk for as long as we like.</p>
       <div class="pillars">
         <div><span class="num">Cigars</span><small>They’re how it all began, and we still take our time over them.</small></div>
         <div><span class="num g">People</span><small>Friends who keep coming back and give the club its character.</small></div>
@@ -467,7 +452,7 @@
     <div class="timeline">
       <div class="tl-row">
         <div class="tl-when">Weekly</div>
-        <div class="tl-what"><h3>Lounge Evenings</h3><p>The doors are open, the humidor is stocked, and members drift in for a cigar and a quiet pour.</p></div>
+        <div class="tl-what"><h3>Lounge Evenings</h3><p>The humidor is stocked, and members drift in for a cigar and a quiet pour.</p></div>
       </div>
       <div class="tl-row">
         <div class="tl-when">Monthly</div>
@@ -495,12 +480,9 @@
     <div class="join-card">
       <div>
         <p class="eyebrow" style="color:#dcb264">Membership</p>
-        <h2>More than a card or a number.</h2>
-        <p>To us, membership is the feeling of belonging among the people who create this club together. If you like good cigars, interesting conversation and good company, you’ll feel at home here.</p>
+        <h2>Membership is by invitation.</h2>
+        <p>You can’t apply to join. We keep the club small on purpose and invite new members ourselves. To us, membership isn’t just a card or a number. It’s the feeling of belonging among the people who create this club together.</p>
         <p class="founders"><strong>Founding members</strong> Our first members were there when the club was born. That status is theirs for good.</p>
-        <div style="margin-top:30px;position:relative;z-index:2">
-          <a class="btn btn-primary" href="#apply">Request to Join</a>
-        </div>
       </div>
       <ul class="join-perks">
         <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> Club evenings in the lounge, humidor included</li>
@@ -514,46 +496,6 @@
   </div>
 </section>
 
-<!-- ============ APPLY / FORM ============ -->
-<section class="apply" id="apply">
-  <div class="wrap apply-wrap">
-    <div class="section-head" style="margin-bottom:30px">
-      <p class="eyebrow red">Membership</p>
-      <h2>Request to join the club.</h2>
-      <p>Leave us a few details and we’ll be in touch by email. No obligation — just the first step toward a chair by the fire.</p>
-    </div>
-    <form action="https://formsubmit.co/cigarclub@zert.cz" method="POST">
-      <input type="hidden" name="_subject" value="New membership request – Cigar Club Žertovo">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_next" value="https://adamzert1.github.io/cigar-club-zertovo/thanks.html">
-      <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <div class="form-grid">
-        <div class="field">
-          <label for="name">Name</label>
-          <input id="name" type="text" name="Name" required placeholder="Your name">
-        </div>
-        <div class="field">
-          <label for="email">Email</label>
-          <input id="email" type="email" name="Email" required placeholder="you@example.com">
-        </div>
-        <div class="field full">
-          <label for="phone">Phone (optional)</label>
-          <input id="phone" type="tel" name="Phone" placeholder="So we can reach you faster">
-        </div>
-        <div class="field full">
-          <label for="msg">A little about you</label>
-          <textarea id="msg" name="Message" placeholder="How did you hear about us, and what draws you to the club?"></textarea>
-        </div>
-      </div>
-      <div class="form-actions">
-        <button class="btn btn-primary" type="submit">Send request</button>
-        <span class="form-note">Sent straight to cigarclub@zert.cz</span>
-      </div>
-    </form>
-  </div>
-</section>
-
 <!-- ============ CONTACT / FOOTER ============ -->
 <footer class="contact" id="contact">
   <div class="wrap">
@@ -561,7 +503,7 @@
       <div>
         <p class="label">Find Us</p>
         <h2>Cigar Club Žertovo</h2>
-        <p>Come and knock on the door, or let us know ahead of time. The fire’s usually lit already. To Žertovo!</p>
+        <p>A private club for members and their guests. We meet by invitation. To Žertovo!</p>
       </div>
       <div>
         <p class="label">Location &amp; Contact</p>
