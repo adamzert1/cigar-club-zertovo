@@ -185,24 +185,6 @@
   .tl-what h3{font-size:1.2rem;margin-bottom:5px}
   .tl-what p{color:var(--muted);margin:0;font-size:.96rem}
 
-  /* membership / join */
-  .join{background:var(--paper)}
-  .join-card{
-    background:linear-gradient(155deg,#211e1b,#2f2823);border-radius:24px;color:var(--cream);
-    padding:64px 56px;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;
-    box-shadow:var(--shadow);position:relative;overflow:hidden;
-  }
-  .join-card::before{content:"";position:absolute;width:300px;height:300px;border-radius:50%;
-    background:radial-gradient(circle,rgba(20,105,63,.3),transparent 70%);top:-100px;right:-60px}
-  .join-card h2{font-size:clamp(2rem,3.2vw,2.6rem);color:#fff;position:relative;z-index:2}
-  .join-card p{color:rgba(251,249,245,.8);margin:18px 0 0;position:relative;z-index:2}
-  .join-card .founders{border-left:2px solid var(--gold);padding-left:18px;margin-top:24px}
-  .founders strong{display:block;font-family:'Playfair Display',serif;font-size:1.15rem;color:#fff}
-  .join-perks{list-style:none;padding:0;margin:0;position:relative;z-index:2;display:grid;gap:14px}
-  .join-perks li{display:flex;gap:12px;align-items:flex-start;font-size:.98rem}
-  .join-perks .tick{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;margin-top:2px}
-  .join-perks .tick svg{width:12px;height:12px}
-
   /* contact / footer */
   .contact{background:var(--black);color:var(--cream)}
   .contact-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:48px}
@@ -228,7 +210,6 @@
     .about-grid{grid-template-columns:1fr;gap:36px}
     .cards{grid-template-columns:1fr 1fr}
     .rum-grid{grid-template-columns:1fr 1fr}
-    .join-card{grid-template-columns:1fr;padding:48px 32px}
     .contact-grid{grid-template-columns:1fr 1fr}
     nav.links,.nav-cta{display:none}
   }
@@ -255,7 +236,6 @@
       <a href="#events">Events</a>
       <a href="#rum">Rum Cellar</a>
       <a href="#rhythm">Calendar</a>
-      <a href="#join">Membership</a>
     </nav>
     <div class="nav-right">
       <span class="lang">
@@ -474,28 +454,6 @@
   </div>
 </section>
 
-<!-- ============ MEMBERSHIP ============ -->
-<section class="join" id="join">
-  <div class="wrap">
-    <div class="join-card">
-      <div>
-        <p class="eyebrow" style="color:#dcb264">Membership</p>
-        <h2>Membership is by invitation.</h2>
-        <p>You can’t apply to join. We keep the club small on purpose and invite new members ourselves. To us, membership isn’t just a card or a number. It’s the feeling of belonging among the people who create this club together.</p>
-        <p class="founders"><strong>Founding members</strong> Our first members were there when the club was born. That status is theirs for good.</p>
-      </div>
-      <ul class="join-perks">
-        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> Club evenings in the lounge, humidor included</li>
-        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> Cigar and rum tastings</li>
-        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> Evenings with interesting people from the cigar world</li>
-        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> Trips together</li>
-        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> A seat at every feast &amp; BBQ</li>
-        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> An invitation to the Badger Night</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
 <!-- ============ CONTACT / FOOTER ============ -->
 <footer class="contact" id="contact">
   <div class="wrap">
@@ -525,7 +483,7 @@
         <img class="logo" src="logo-small.webp" alt="" width="44" height="49" />
         <span>Žertovo · Cigar Club</span>
       </div>
-      <small>© 2026 Cigar Club Žertovo · A branch of the Žertovo family.</small>
+      <small>© 2026 Cigar Club Žertovo.</small>
     </div>
   </div>
 </footer>
