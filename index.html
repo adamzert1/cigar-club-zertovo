@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Cigar Club Žertovo — Smoke, Feast & Fellowship</title>
 <link rel="icon" type="image/png" href="favicon.png" />
-<meta name="description" content="Cigar Club Žertovo — a members' club at Bristvi Křečhoř 18. A place for good company, friendship, interesting conversation and, of course, good cigars." />
+<meta name="description" content="Cigar Club Žertovo — a members' club at Bříství Křečhoř 18. A place for good company, friendship, interesting conversation and, of course, good cigars." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -93,7 +93,7 @@
   }
   .hero-inner{
     position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;
-    align-items:center;padding:96px 0 104px;
+    align-items:center;padding:96px 28px 104px;
   }
   .hero h1{font-size:clamp(2.6rem,5.4vw,4.4rem);color:#fff;letter-spacing:-.01em}
   .hero h1 em{font-style:italic;color:#fff}
@@ -102,6 +102,8 @@
     display:inline-flex;align-items:center;gap:10px;font-size:.82rem;letter-spacing:.16em;
     text-transform:uppercase;color:rgba(251,249,245,.7);margin-bottom:26px;font-weight:600;
   }
+  .hero a.loc{text-decoration:none}
+  .hero a.loc:hover{color:var(--gold-light)}
   .hero .loc svg{width:16px;height:16px}
   .hero-cta{display:flex;gap:16px;flex-wrap:wrap}
   .hero-figure{display:flex;justify-content:center;align-items:center}
@@ -188,6 +190,7 @@
   .contact p{color:rgba(251,249,245,.72);max-width:42ch}
   .contact .label{text-transform:uppercase;letter-spacing:.2em;font-size:.72rem;color:var(--gold-light);font-weight:600;margin-bottom:14px}
   .contact a.line{display:block;text-decoration:none;color:var(--cream);margin-bottom:10px;font-size:1rem;opacity:.9}
+  .contact a.line small{display:block;color:var(--gold-light);font-size:.85rem}
   .contact a.line:hover{color:var(--gold-light);opacity:1}
   .footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:60px;padding-top:26px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
   .footer-bottom small{color:rgba(251,249,245,.5);font-size:.82rem}
@@ -198,7 +201,7 @@
 
 
   @media (max-width:920px){
-    .hero-inner{grid-template-columns:1fr;text-align:center;padding:72px 0 80px}
+    .hero-inner{grid-template-columns:1fr;text-align:center;padding:72px 28px 80px}
     .hero .loc,.hero-cta{justify-content:center}
     .hero .lead{margin-left:auto;margin-right:auto}
     .hero-figure{order:-1}
@@ -250,10 +253,10 @@
       <p class="eyebrow" style="color:#dcb264">Born from a love of cigars</p>
       <h1>We came for the cigars.<br>We stayed for the <em>people</em>.</h1>
       <p class="lead">Cigar Club Žertovo is a private club for good company, friendship, interesting conversation and, of course, good cigars. By invitation only.</p>
-      <div class="loc">
+      <a class="loc" href="https://www.google.com/maps/dir/?api=1&amp;destination=K%C5%99e%C4%8Dho%C5%99%2018%2C%20280%2002" target="_blank" rel="noopener" title="Open directions in Google Maps">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-5.5 7-11a7 7 0 0 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
-        Bristvi Křečhoř 18
-      </div>
+        Bříství Křečhoř 18
+      </a>
       <div class="hero-cta">
         <a class="btn btn-ghost" href="#events">See What We Do</a>
       </div>
@@ -278,7 +281,7 @@
       <p class="eyebrow">The Club</p>
       <h2>A club made by its people.</h2>
       <p>Žertovo was born from a love of cigars. Over time, it turned out that the cigars weren’t the most important part. What matters most is the people who keep coming back, spend time together and create the atmosphere that gives the club its character.</p>
-      <p>At Bristvi Křečhoř 18, in private, we light up, open a good bottle and talk for as long as we like. Would you like to join us? Get in touch with one of the founders.</p>
+      <p>At Bříství Křečhoř 18, in private, we light up, open a good bottle and talk for as long as we like. Would you like to join us? Get in touch with one of the founders.</p>
       <div class="pillars">
         <div><span class="num">Cigars</span><small>They’re how it all began, and we still take our time over them.</small></div>
         <div><span class="num g">People</span><small>Friends who keep coming back and give the club its character.</small></div>
@@ -450,7 +453,7 @@
       </div>
       <div>
         <p class="label">Location &amp; Contact</p>
-        <a class="line" href="https://maps.google.com/?q=Bristvi+Křečhoř+18" target="_blank" rel="noopener">Bristvi Křečhoř 18</a>
+        <a class="line" href="https://www.google.com/maps/dir/?api=1&amp;destination=K%C5%99e%C4%8Dho%C5%99%2018%2C%20280%2002" target="_blank" rel="noopener">Bříství Křečhoř 18<small>Get directions in Google Maps</small></a>
         <a class="line" href="mailto:cigarclub@zert.cz">cigarclub@zert.cz</a>
       </div>
     </div>
