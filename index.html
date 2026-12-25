@@ -4,6 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Cigar Club Žertovo — Smoke, Feast & Fellowship</title>
+<link rel="icon" type="image/png" href="favicon.png" />
 <meta name="description" content="Cigar Club Žertovo — a members' club in Bristvi Křečhoř 18 for cigars, rum collecting, open-fire feasts, BBQ and unforgettable nights." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -62,7 +63,7 @@
   }
   .nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px}
   .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700}
-  .brand .logo{width:38px;height:46px}
+  .brand .logo{width:auto;height:54px}
   .brand .name{font-family:'Playfair Display',serif;font-size:1.15rem;letter-spacing:.01em}
   .brand .name small{display:block;font-family:'Inter',sans-serif;font-weight:500;font-size:.62rem;letter-spacing:.32em;text-transform:uppercase;color:var(--muted)}
   nav.links{display:flex;gap:30px}
@@ -103,18 +104,7 @@
   .hero .loc svg{width:16px;height:16px}
   .hero-cta{display:flex;gap:16px;flex-wrap:wrap}
   .hero-figure{display:flex;justify-content:center;align-items:center}
-  .crest{
-    width:min(380px,90%);aspect-ratio:1;border-radius:50%;
-    background:radial-gradient(circle at 50% 38%, rgba(255,255,255,.96), rgba(244,240,232,.9));
-    box-shadow:0 30px 70px -25px rgba(0,0,0,.7), inset 0 0 0 10px rgba(255,255,255,.5);
-    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
-    padding:34px;text-align:center;color:var(--black);
-  }
-  .crest .arc{font-family:'Playfair Display',serif;font-style:italic;font-size:1.5rem;color:var(--black);margin-bottom:2px}
-  .crest .tree{width:120px;height:130px}
-  .crest .est{font-size:.62rem;letter-spacing:.32em;text-transform:uppercase;color:var(--muted);margin-top:6px}
-  .crest .zer{font-family:'Playfair Display',serif;font-weight:800;font-size:2rem;letter-spacing:.02em}
-  .crest .rule{width:120px;height:2px;background:var(--black);margin:3px 0}
+  .crest{width:min(420px,88%);height:auto;filter:drop-shadow(0 24px 40px rgba(0,0,0,.55))}
 
   /* marquee strip */
   .strip{background:var(--black);color:var(--cream);overflow:hidden;white-space:nowrap;padding:14px 0}
@@ -222,7 +212,7 @@
   .footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:60px;padding-top:26px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
   .footer-bottom small{color:rgba(251,249,245,.5);font-size:.82rem}
   .footer-brand{display:flex;align-items:center;gap:12px}
-  .footer-brand .logo{width:30px;height:36px}
+  .footer-brand .logo{width:auto;height:48px}
   .footer-brand span{font-family:'Playfair Display',serif;font-size:1rem}
   .disclaimer{background:#141311;color:rgba(251,249,245,.4);text-align:center;font-size:.74rem;padding:16px;letter-spacing:.04em}
 
@@ -258,7 +248,6 @@
     .contact-grid{grid-template-columns:1fr}
     .tl-row{grid-template-columns:1fr;gap:6px}
     section{padding:72px 0}
-    .crest .zer{font-size:1.6rem}
     .form-grid{grid-template-columns:1fr}
   }
 </style>
@@ -269,24 +258,7 @@
 <header class="nav">
   <div class="wrap nav-inner">
     <a class="brand" href="#top" aria-label="Cigar Club Žertovo home">
-      <!-- mini tree logo -->
-      <svg class="logo" viewBox="0 0 80 96" aria-hidden="true">
-        <g>
-          <circle cx="40" cy="20" r="7" fill="#e0231f"/>
-          <circle cx="26" cy="26" r="6" fill="#1d1d1b"/>
-          <circle cx="54" cy="26" r="6" fill="#1c9a3c"/>
-          <circle cx="18" cy="38" r="6" fill="#e0231f"/>
-          <circle cx="33" cy="34" r="6" fill="#1c9a3c"/>
-          <circle cx="48" cy="34" r="6" fill="#e0231f"/>
-          <circle cx="62" cy="38" r="6" fill="#1d1d1b"/>
-          <circle cx="24" cy="48" r="6" fill="#1c9a3c"/>
-          <circle cx="40" cy="46" r="6" fill="#1d1d1b"/>
-          <circle cx="56" cy="48" r="6" fill="#e0231f"/>
-          <circle cx="34" cy="58" r="5.5" fill="#1c9a3c"/>
-          <circle cx="48" cy="58" r="5.5" fill="#1c9a3c"/>
-          <rect x="37.5" y="60" width="5" height="26" rx="2" fill="#1d1d1b"/>
-        </g>
-      </svg>
+      <img class="logo" src="logo-small.webp" alt="" width="44" height="49" />
       <span class="name">Žertovo<small>Cigar Club</small></span>
     </a>
     <nav class="links">
@@ -324,29 +296,7 @@
       </div>
     </div>
     <div class="hero-figure">
-      <div class="crest">
-        <span class="arc">Cigar club</span>
-        <!-- full tree logo -->
-        <svg class="tree" viewBox="0 0 80 96" aria-label="Žertovo tree emblem">
-          <circle cx="40" cy="18" r="7.5" fill="#e0231f"/>
-          <circle cx="25" cy="24" r="6.5" fill="#1d1d1b"/>
-          <circle cx="55" cy="24" r="6.5" fill="#1c9a3c"/>
-          <circle cx="16" cy="37" r="6.5" fill="#e0231f"/>
-          <circle cx="32" cy="33" r="6.5" fill="#1c9a3c"/>
-          <circle cx="48" cy="33" r="6.5" fill="#e0231f"/>
-          <circle cx="64" cy="37" r="6.5" fill="#1d1d1b"/>
-          <circle cx="22" cy="48" r="6.5" fill="#1c9a3c"/>
-          <circle cx="40" cy="45" r="7" fill="#1d1d1b"/>
-          <circle cx="58" cy="48" r="6.5" fill="#e0231f"/>
-          <circle cx="33" cy="58" r="6" fill="#1c9a3c"/>
-          <circle cx="48" cy="58" r="6" fill="#1c9a3c"/>
-          <rect x="37" y="60" width="6" height="30" rx="2.5" fill="#1d1d1b"/>
-        </svg>
-        <div class="rule"></div>
-        <div class="zer">Žertovo</div>
-        <div class="rule"></div>
-        <span class="est">Est. by the fireside</span>
-      </div>
+      <img class="crest" src="logo.webp" alt="Cigar Club Žertovo crest" width="820" height="903" />
     </div>
   </div>
 </section>
@@ -625,9 +575,7 @@
     </div>
     <div class="footer-bottom">
       <div class="footer-brand">
-        <svg class="logo" viewBox="0 0 80 96" aria-hidden="true">
-          <circle cx="40" cy="20" r="7" fill="#e0231f"/><circle cx="26" cy="26" r="6" fill="#1d1d1b"/><circle cx="54" cy="26" r="6" fill="#1c9a3c"/><circle cx="18" cy="38" r="6" fill="#e0231f"/><circle cx="33" cy="34" r="6" fill="#1c9a3c"/><circle cx="48" cy="34" r="6" fill="#e0231f"/><circle cx="62" cy="38" r="6" fill="#1d1d1b"/><circle cx="24" cy="48" r="6" fill="#1c9a3c"/><circle cx="40" cy="46" r="6" fill="#1d1d1b"/><circle cx="56" cy="48" r="6" fill="#e0231f"/><circle cx="34" cy="58" r="5.5" fill="#1c9a3c"/><circle cx="48" cy="58" r="5.5" fill="#1c9a3c"/><rect x="37.5" y="60" width="5" height="26" rx="2" fill="#fbf9f5"/>
-        </svg>
+        <img class="logo" src="logo-small.webp" alt="" width="44" height="49" />
         <span>Žertovo · Cigar Club</span>
       </div>
       <small>© 2026 Cigar Club Žertovo · A branch of the Žertovo family.</small>
