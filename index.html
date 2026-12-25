@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Cigar Club Žertovo — Smoke, Feast & Fellowship</title>
 <link rel="icon" type="image/png" href="favicon.png" />
-<meta name="description" content="Cigar Club Žertovo — a members' club in Bristvi Křečhoř 18 for cigars, rum collecting, open-fire feasts, BBQ and unforgettable nights." />
+<meta name="description" content="Cigar Club Žertovo — a members' club at Bristvi Křečhoř 18. A place for good company, friendship, interesting conversation and, of course, good cigars." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -138,7 +138,7 @@
     position:relative;display:flex;align-items:flex-end;padding:30px;color:var(--cream);
   }
   .about-art .smoke{position:absolute;inset:0;opacity:.5}
-  .about-art .cap{position:relative;z-index:2;font-family:'Playfair Display',serif;font-style:italic;font-size:1.3rem;max-width:24ch}
+  .about-grid .about-art .cap{color:var(--cream);margin:0;position:relative;z-index:2;font-family:'Playfair Display',serif;font-style:italic;font-size:1.3rem;max-width:24ch}
 
   /* events */
   .events{background:var(--paper)}
@@ -195,6 +195,8 @@
     background:radial-gradient(circle,rgba(28,154,60,.3),transparent 70%);top:-100px;right:-60px}
   .join-card h2{font-size:clamp(2rem,3.2vw,2.6rem);color:#fff;position:relative;z-index:2}
   .join-card p{color:rgba(251,249,245,.8);margin:18px 0 0;position:relative;z-index:2}
+  .join-card .founders{border-left:2px solid var(--gold);padding-left:18px;margin-top:24px}
+  .founders strong{display:block;font-family:'Playfair Display',serif;font-size:1.15rem;color:#fff}
   .join-perks{list-style:none;padding:0;margin:0;position:relative;z-index:2;display:grid;gap:14px}
   .join-perks li{display:flex;gap:12px;align-items:flex-start;font-size:.98rem}
   .join-perks .tick{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;margin-top:2px}
@@ -283,9 +285,9 @@
 <section class="hero">
   <div class="wrap hero-inner">
     <div class="hero-text">
-      <p class="eyebrow" style="color:#8fd6a0">A branch of the Žertovo family</p>
-      <h1>Where smoke,<br><em>rum</em> &amp; good company<br>grow on the same tree.</h1>
-      <p class="lead">Cigar Club Žertovo is a private gathering place for those who take their cigars slowly, their rum seriously, and their feasts loudly. Pull up a chair by the fire — the evening is just getting started.</p>
+      <p class="eyebrow" style="color:#8fd6a0">Born from a love of cigars</p>
+      <h1>We came for the cigars.<br>We stayed for the <em>people</em>.</h1>
+      <p class="lead">Cigar Club Žertovo is a place for good company, friendship, interesting conversation and, of course, good cigars. Pull up a chair — the evening is just getting started.</p>
       <div class="loc">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-5.5 7-11a7 7 0 0 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
         Bristvi Křečhoř 18
@@ -313,13 +315,13 @@
   <div class="wrap about-grid">
     <div>
       <p class="eyebrow">The Club</p>
-      <h2>A small club with a big table.</h2>
-      <p>Tucked away at Bristvi Křečhoř 18, Cigar Club Žertovo is where members gather to light a good cigar, open a rare bottle, and let an evening unwind the way it should — without a clock in sight.</p>
-      <p>We carry the spirit of the Žertovo family: the same dotted tree, the same red, green and black, the same belief that the best moments are shared around fire and food. But the club stands on its own roots — a place built for cigars, rum, and the people who appreciate both.</p>
+      <h2>A club made by its people.</h2>
+      <p>Žertovo was born from a love of cigars. Over time, it turned out that the cigars weren’t the most important part. What matters most is the people who keep coming back, spend time together and create the atmosphere that gives the club its character.</p>
+      <p>We don’t want to be overly formal or closed off. At Bristvi Křečhoř 18 you can light up in peace, open a good bottle and talk for as long as you like.</p>
       <div class="pillars">
-        <div><span class="num">Smoke</span><small>A relaxed lounge for slow cigars and long conversation.</small></div>
-        <div><span class="num g">Spirit</span><small>A growing cellar of collectible and tasting rums.</small></div>
-        <div><span class="num k">Feast</span><small>Open-fire BBQ, special nights and seasonal feasts.</small></div>
+        <div><span class="num">Cigars</span><small>They’re how it all began, and we still take our time over them.</small></div>
+        <div><span class="num g">People</span><small>Friends who keep coming back and give the club its character.</small></div>
+        <div><span class="num k">Traditions</span><small>We create them together, and they belong to Žertovo.</small></div>
       </div>
     </div>
     <div class="about-art">
@@ -334,7 +336,7 @@
           <circle cx="310" cy="150" r="4" fill="#fbf9f5" opacity=".7"/>
         </g>
       </svg>
-      <p class="cap">“We don’t rush the good things. We light them, pour them, and pass them around.”</p>
+      <p class="cap">“What matters most is the people who keep coming back.”</p>
     </div>
   </div>
 </section>
@@ -492,18 +494,20 @@
     <div class="join-card">
       <div>
         <p class="eyebrow" style="color:#8fd6a0">Membership</p>
-        <h2>Pull up a chair at the table.</h2>
-        <p>Žertovo is a members’ club, kept small on purpose. Membership is by introduction and a shared love of good cigars, good rum and good company. If that sounds like your kind of evening, come and find us.</p>
+        <h2>More than a card or a number.</h2>
+        <p>To us, membership is the feeling of belonging among the people who create this club together. If you like good cigars, interesting conversation and good company, you’ll feel at home here.</p>
+        <p class="founders"><strong>Founding members</strong> Our first members were there when the club was born. That status is theirs for good.</p>
         <div style="margin-top:30px;position:relative;z-index:2">
           <a class="btn btn-primary" href="#apply">Request to Join</a>
         </div>
       </div>
       <ul class="join-perks">
-        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> Access to the lounge &amp; humidor</li>
-        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> Pours from the club rum cellar</li>
+        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> Club evenings in the lounge, humidor included</li>
+        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> Cigar and rum tastings</li>
+        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> Evenings with interesting people from the cigar world</li>
+        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> Trips together</li>
         <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> A seat at every feast &amp; BBQ</li>
         <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> An invitation to the Badger Night</li>
-        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> A standing welcome by the fire</li>
       </ul>
     </div>
   </div>
@@ -556,7 +560,7 @@
       <div>
         <p class="label">Find Us</p>
         <h2>Cigar Club Žertovo</h2>
-        <p>Come knock on the door, or send word ahead. The fire’s usually already lit.</p>
+        <p>Come and knock on the door, or let us know ahead of time. The fire’s usually lit already. To Žertovo!</p>
       </div>
       <div>
         <p class="label">Location &amp; Contact</p>
